@@ -378,7 +378,7 @@
         <ul>
           <li><strong>Hotkeys</strong>: <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd> to dictate, or hold <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd> while you talk and let go to write. <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>R</kbd> rewords what's highlighted from a menu, <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>W</kbd> straight away, and <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd> pastes your last dictation again. Change them to suit you, or make a mouse side button hold to talk.</li>
           <li><strong>A bubble</strong> you can click instead and drag anywhere, in four sizes and as see-through as you like, or kept out of chosen apps such as games. It never takes the focus from what you're typing in.</li>
-          <li><strong>Works in any app that pastes</strong> with <kbd>Ctrl</kbd>+<kbd>V</kbd>. <kbd>Esc</kbd> cancels; <kbd>Ctrl</kbd>+<kbd>Z</kbd> undoes. If a paste doesn't show up, the text waits on the clipboard and you're told.</li>
+          <li><strong>Works in any app that pastes</strong> with <kbd>Ctrl</kbd>+<kbd>V</kbd>. <kbd>Esc</kbd> cancels; <kbd>Ctrl</kbd>+<kbd>Z</kbd> undoes. If a paste doesn't show up, or the conversation changed while OutCast was writing, the text waits on the clipboard and you're told.</li>
           <li><strong>Keyboard only</strong>, if you'd rather OutCast never touched the microphone: the rewording hotkeys and menus still work.</li>
           <li><strong>Light or dark</strong>, following Windows or your choice, with a side panel that stays out of the way.</li>
           <li><strong>Your impact</strong>: words dictated, time saved, daily streaks and the same badges as the phone.</li>
@@ -397,7 +397,7 @@
       <table>
         <thead><tr><th scope="col">What</th><th scope="col">Where it goes</th></tr></thead>
         <tbody>
-          <tr><td>Your recording</td><td>To Groq for speech-to-text, then deleted from your device.</td></tr>
+          <tr><td>Your recording</td><td>To Groq for speech-to-text, then deleted from your device. If it couldn't be turned into text, it's kept on your device until you try it again or dismiss it, another dictation works, or OutCast restarts.</td></tr>
           <tr><td>The words heard</td><td>To Anthropic (Claude) to be tidied, with a little of the text around your cursor. To Groq instead if you have no Claude key.</td></tr>
           <tr><td>Your API keys</td><td>Encrypted on your device (Android Keystore, Windows data protection). In a backup only if you tick the box.</td></tr>
           <tr><td>History</td><td>On your device only. Choose how long it's kept, turn it off, or keep chosen apps out of it.</td></tr>
